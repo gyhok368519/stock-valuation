@@ -303,7 +303,7 @@ def main():
     with open('db_data.json', 'w', encoding='utf-8') as fp:
         json.dump(payload, fp, ensure_ascii=False, separators=(',', ':'))
     with open('db_meta.json', 'w', encoding='utf-8') as fp:
-        json.dump(meta, ensure_ascii=False, separators=(',', ':'))
+        json.dump(meta, fp, ensure_ascii=False, separators=(',', ':'))
     print('WROTE db_data.json v%d %s count=%d size=%d' % (
         new_v, meta['d'], meta['c'], len(json.dumps(payload, ensure_ascii=False, separators=(',', ':')))))
 
